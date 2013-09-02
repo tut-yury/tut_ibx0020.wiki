@@ -30,7 +30,7 @@ sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu '`lsb_release -cs`' mai
 && wget http://packages.ros.org/ros.key -O - | sudo apt-key add - \
 && sudo apt-get update \
 && sudo apt-get -y install ros-hydro-stage-ros ros-hydro-ros ros-hydro-uwsim ros-hydro-rosbridge-suite \
-ros-hydro-navigation ros-hydro-gmapping ros-hydro-imagepipeline \
+ros-hydro-navigation ros-hydro-gmapping ros-hydro-image-pipeline \
 ros-hydro-visualization-tutorials ros-hydro-ros-tutorials ros-hydro-geometry-tutorials ros-hydro-common-tutorials ros-hydro-urdf-tutorial \
 ros-hydro-diagnostics ros-hydro-filters ros-hydro-laser-pipeline ros-hydro-geometry ros-hydro-pluginlib \
 ros-hydro-robot-model ros-hydro-vision-opencv ros-hydro-perception-pcl ros-hydro-rqt-common-plugins ros-hydro-actionlib \
