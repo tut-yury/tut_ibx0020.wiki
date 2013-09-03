@@ -22,7 +22,7 @@ The preferred, safest and fastest way is to use the pre-configured virtual machi
 
 == General packages installation ==
 ```bash
-sudo apt-get -y install dkms htop mesa-utils build-essential
+sudo apt-get -y install dkms htop mesa-utils build-essential git
 ```
 
 == ROS installation ==
