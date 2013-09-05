@@ -1,4 +1,3 @@
-# Installation
 Here are the two simplest options for using software required for the Robotics course.
 
 ## Virtual Installation
