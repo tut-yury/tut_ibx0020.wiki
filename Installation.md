@@ -1,7 +1,6 @@
 # Installation
 Here are the two simplest options for using software required for the Robotics course.
 
-Alternatively, you can choose the second safe option (LiveUSB) or install (x)ubuntu 12.04 on your computer and use instructions from [Manual installation](Manual-installation) to download and install additional software required for the course.
 ## Virtual Installation
 This type of installation is absolutely safe (only one program is needed to be installed) and IS RECOMMENDED for most users.
 You will need a computer with Windows, OS X or Linux operating system with 2GB of RAM and 8 GB of disk space to run the VM.
@@ -40,3 +39,9 @@ http://biorobotics.ttu.ee/Robotics2013/RoboticsCourse2013.iso
   * Enter EFI/BIOS setup of your computer (usually DEL or F2) and alter boot order to make the external drive your choice. 
   * OR use Boot Menu (read from the very first boot screen which button is used to bring it up, on HP laptop, for example, press F9 multiple times while starting). 
 1. Username is 'ubuntu', password is '' (empty).
+1. If you wish to install Ubuntu permanently into your drive, you can do it by clicking Install Ubuntu 12.04 lts shortcut on LiveUSB desktop or by choosing the appropriate option form LiveUSB boot menu.
+
+#Alternative installation
+If the VM and LiveUSB options don't work for you, you can install (x)ubuntu 12.04 on your computer and use instructions from [Manual installation](Manual-installation) to download and install additional software required for the course.
+
+If you have a previously installed Ubuntu with ROS Hydro, please make sure that you updated your packages after Sep 5, 2013.
