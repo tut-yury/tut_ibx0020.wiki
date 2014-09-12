@@ -44,6 +44,8 @@ http://biorobotics.ttu.ee/Robotics2014/RoboticsCourse2014.iso
   * OR use Boot Menu (read from the very first boot screen which button is used to bring it up, on HP laptop, for example, press F9 multiple times while starting). 
 1. Username is 'ubuntu', password is '' (empty).
 1. If you wish to install Ubuntu permanently into your drive, you can do it by clicking Install Ubuntu 12.04 LTS shortcut on LiveUSB desktop or by choosing the appropriate option form LiveUSB boot menu.
+1. To make installation identical to VM (ROS configured and can be run from commandline), run the following command and reopen terminal afterwards:
+`rosdep update && echo "source /opt/ros/hydro/setup.bash" >> ~/.bashrc`
 
 #Alternative installation
 If the VM and LiveUSB options don't work for you, you can install (l)ubuntu 12.04 on your computer and use instructions from [Manual installation](Manual-installation) to download and install additional software required for the course.
