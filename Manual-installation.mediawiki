@@ -38,5 +38,5 @@ ros-hydro-diagnostics ros-hydro-filters ros-hydro-laser-pipeline ros-hydro-geome
 ros-hydro-robot-model ros-hydro-vision-opencv ros-hydro-perception-pcl ros-hydro-rqt-common-plugins ros-hydro-actionlib \
 ros-hydro-rqt-robot-plugins ros-hydro-image-common ros-hydro-dynamic-reconfigure ros-hydro-image-transport-plugins \
 ros-hydro-nodelet-core \
-&& sudo rosdep init && rosdep update && echo "source /opt/ros/hydro/setup.bash" >> ~/.bashrc # reopen terminal afterwards
+&& sudo rosdep init && rosdep update && echo "source /opt/ros/hydro/setup.bash" >> ~/.bash_aliases # reopen terminal afterwards
 ```
