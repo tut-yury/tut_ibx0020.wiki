@@ -1,7 +1,4 @@
 Here are the two simplest options for using software required for the Robotics course.
-## Important
-
-Software packages for the robotics course are present are available only versions of Ubuntu prior to version 14.04. Thus, please, don't upgrade your VM or installation to anything newer than 13.10.
 
 ## Virtual Installation
 This type of installation is absolutely safe (only one program is needed to be installed) and IS RECOMMENDED for most users.
@@ -12,12 +9,12 @@ You will need a computer with Windows, OS X or Linux operating system with 2GB o
 1. Go to http://www.virtualbox.org/wiki/Downloads and download a suitable file for your platform.
 At the time of writing the current version is 4.3.16. It is strongly recommended to use exactly the same version but future version will work too (additional steps might be required to re-install Guest Additions).
 1. Install the VirtualBox software for your operating system.
-1. Download virtual machine image from the following URL: http://biorobotics.ttu.ee/Robotics2014/RoboticsCourse2014.ova
+1. Download virtual machine image from the following URL: http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.ova
 1. Import it into VirtualBox:
   * File->Import appliance, then Open Appliance.
   * Browse to the OVA file you downloaded and press Open.
   * Press Next, then Import. Wait for several minutes.
-1. Start your "RoboticsCourse2014" Virtual Machine by selecting it and pressing the Start button.
+1. Start your "IBX0020-2014" Virtual Machine by selecting it and pressing the Start button.
 1. Username is 'user', password is ' ' (one space symbol).
 
 ## LiveUSB
@@ -25,8 +22,8 @@ This option doesn't need any installations, but requires an external drive (USB 
 This option is especially suitable for older computers with lower specs, since it doesn't require any virtualization and the software runs natively (i.e. faster).
 
 1. Download ISO image from the following URL:
-http://biorobotics.ttu.ee/Robotics2014/RoboticsCourse2014.iso
-1. Write it to external drive (it is possible that you will loose data on it, so make a backup) 
+http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.iso
+1. Write it to external drive (make a backup, just in case) 
  * Download UNetbootin from http://unetbootin.sourceforge.net/ for your OS
  * Insert your external drive, wait until it is recognized and run UNetbootin
  * Select Diskimage (lower) radio button and browse to the ISO file you downloaded, press Open
@@ -43,9 +40,9 @@ http://biorobotics.ttu.ee/Robotics2014/RoboticsCourse2014.iso
   * Enter EFI/BIOS setup of your computer (usually DEL or F2) and alter boot order to make the external drive your choice. 
   * OR use Boot Menu (read from the very first boot screen which button is used to bring it up, on HP laptop, for example, press F9 multiple times while starting). 
 1. Username is 'ubuntu', password is '' (empty).
-1. If you wish to install Ubuntu permanently into your drive, you can do it by clicking Install Ubuntu 12.04 LTS shortcut on LiveUSB desktop or by choosing the appropriate option form LiveUSB boot menu.
+1. If you wish to install Ubuntu permanently into your drive, you can do it by clicking Install Ubuntu 14.04 LTS shortcut on LiveUSB desktop or by choosing the appropriate option form LiveUSB boot menu.
 1. To make installation identical to VM (ROS configured and can be run from commandline), run the following command and reopen terminal afterwards:
-`rosdep update && echo "source /opt/ros/hydro/setup.bash" >> ~/.bashrc`
+`rosdep update && echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc`
 
 #Alternative installation
-If the VM and LiveUSB options don't work for you, you can install (l)ubuntu 12.04 on your computer and use instructions from [Manual installation](Manual-installation) to download and install additional software required for the course.
+If the VM and LiveUSB options don't work for you, you can install (l)ubuntu 14.04 on your computer and use instructions from [Manual installation](Manual-installation) to download and install additional software required for the course.
