@@ -22,7 +22,7 @@ This option doesn't need any installations, but requires an external drive (USB 
 This option is especially suitable for older computers with lower specs, since it doesn't require any virtualization and the software runs natively (i.e. faster).
 
 1. Download ISO image from the following URL:
-http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.iso
+http://biorobotics.ttu.ee/Robotics2014/RoboticsCourse2014.iso
 1. Write it to external drive (make a backup, just in case) 
  * Download UNetbootin from http://unetbootin.sourceforge.net/ for your OS
  * Insert your external drive, wait until it is recognized and run UNetbootin
@@ -30,7 +30,7 @@ http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.iso
  * Put the number of megabytes, that will be available to store your files ("space used to preserve files across reboots")
   * If you have 2GB drive, put 600
   * If you have 4GB drive, put 2600
-  * If you have 6GB drive or bigger, put 4096
+  * If you have 6GB drive or bigger, put 4000
  * Select the path/letter of your Drive. Make sure it is the correct one.
  * Press OK and wait for several minutes.
  * Safely disconnect your drive.
@@ -40,7 +40,10 @@ http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.iso
   * Enter EFI/BIOS setup of your computer (usually DEL or F2) and alter boot order to make the external drive your choice. 
   * OR use Boot Menu (read from the very first boot screen which button is used to bring it up, on HP laptop, for example, press F9 multiple times while starting). 
 1. Username is 'ubuntu', password is '' (empty).
-1. If you wish to install Ubuntu permanently into your drive, you can do it by clicking Install Ubuntu 14.04 LTS shortcut on LiveUSB desktop or by choosing the appropriate option form LiveUSB boot menu.
+1. If you wish to install (L)ubuntu permanently into your drive, you are advised to 
+ * Download the newer ISO file from http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.iso
+ * Write it to usb with persistence of size 0
+ * Boot into the system and click "Install" shortcut on LiveUSB desktop or choose the "Install" option form LiveUSB boot menu.
 1. To make installation identical to VM (ROS configured and can be run from commandline), run the following command and reopen terminal afterwards:
 `rosdep update && echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc`
 
