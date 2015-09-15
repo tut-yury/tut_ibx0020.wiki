@@ -4,7 +4,7 @@ Here are the two simplest options for using software required for the Robotics c
 This type of installation is absolutely safe (only one program is needed to be installed) and IS RECOMMENDED for most users.
 You will need a computer with Windows, OS X or Linux operating system with 2GB of RAM and 8 GB of disk space to run the VM.
 **Please make sure that virtualization extensions (named VT-x or AMD-V) are enabled in the BIOS of your computer**, otherwise you won't be able to run the VM. 
-**In case VM is starting, but is extremely slow, please try the latest version from 4.2.X branch of VirtualBox.**
+**In case VM is starting, but is extremely slow, please try the latest version of VirtualBox.**
 
 1. Go to http://www.virtualbox.org/wiki/Downloads and download a suitable file for your platform.
 At the time of writing the current version is 4.3.16. It is strongly recommended to use exactly the same version but future version will work too (additional steps might be required to re-install Guest Additions).
@@ -22,7 +22,7 @@ This option doesn't need any installations, but requires an external drive (USB 
 This option is especially suitable for older computers with lower specs, since it doesn't require any virtualization and the software runs natively (i.e. faster).
 
 1. Download ISO image from the following URL:
-http://biorobotics.ttu.ee/Robotics2014/RoboticsCourse2014.iso
+http://biorobotics.ttu.ee/Robotics2013/RoboticsCourse2013.iso
 1. Write it to external drive (make a backup, just in case) 
  * Download UNetbootin from http://unetbootin.sourceforge.net/ for your OS
  * Insert your external drive, wait until it is recognized and run UNetbootin
