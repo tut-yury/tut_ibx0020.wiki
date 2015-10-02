@@ -7,7 +7,7 @@ You will need a computer with Windows, OS X or Linux operating system with 2GB o
 **In case VM is starting, but is extremely slow, please try the latest version of VirtualBox.**
 
 1. Go to http://www.virtualbox.org/wiki/Downloads and download a suitable file for your platform.
-At the time of writing the current version is 4.3.16. It is strongly recommended to use exactly the same version but future version will work too (additional steps might be required to re-install Guest Additions).
+The VM is configured for 4.3.16, but future versions should work too (tested with 5.0.4).
 1. Install the VirtualBox software for your operating system.
 1. Download virtual machine image from the following URL: http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.ova
 1. Import it into VirtualBox:
@@ -36,6 +36,11 @@ http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.iso
  * Open file syslinux.cfg on your external drive and replace its contents with the following, save faile and safely disconnect your drive: 
 ```
 default unetbootin
+
+prompt 0
+menu title Robotics Course
+timeout 10
+
 label unetbootin
 menu label ^Start Robotics Course
 	kernel /ubnkern
