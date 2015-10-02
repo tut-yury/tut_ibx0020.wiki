@@ -36,20 +36,10 @@ http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.iso
  * Open file syslinux.cfg on your external drive and replace its contents with the following, save faile and safely disconnect your drive: 
 ```
 default unetbootin
-
-prompt 0
-menu title Robotics Course
-timeout 10
-
 label unetbootin
-menu label ^Start Robotics Course
+menu label ^Start
 	kernel /ubnkern
 	append initrd=/ubninit file=/cdrom/preseed/ubuntu.seed boot=casper quiet splash persistent --
-
-label ubnentry0
-menu label ^Install Lubuntu (permanent changes to HDD!)
-kernel /casper/vmlinuz.efi
-append initrd=/casper/initrd.lz file=/cdrom/preseed/lubuntu.seed boot=casper only-ubiquity  quiet splash --
 ```
 3 . Boot from the external drive and choose "Start Robotics Course"
  * Make sure the external drive is connected and (re)start your computer.
