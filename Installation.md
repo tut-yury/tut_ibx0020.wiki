@@ -9,7 +9,7 @@ You will need a computer with Windows, OS X or Linux operating system with 2GB o
 1. Go to http://www.virtualbox.org/wiki/Downloads and download a suitable file for your platform.
 The VM is configured for 4.3.16, but future versions should work too (tested with 5.0.4).
 1. Install the VirtualBox software for your operating system.
-1. Download virtual machine image from the following URL: http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.ova
+1. Download virtual machine image from the following URL: http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.ova (sha256-sum ``f5d2240f9a1c1b702b9075038217e2c686b8c7a50cb0c97724733007242c50f9``)
 1. Import it into VirtualBox:
   * File->Import appliance, then Open Appliance.
   * Browse to the OVA file you downloaded and press Open.
@@ -22,7 +22,7 @@ This option doesn't need any installations, but requires an external drive (USB 
 This option is especially suitable for older computers with lower specs, since it doesn't require any virtualization and the software runs natively (i.e. faster).
 
 1 . Download ISO image from the following URL:
-http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.iso
+http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.iso (sha256-sum ``185fcccd026f7bb11f072c8d3dd267c6639c93ccc2fbcc0ef819778857e01269``)
 
 2 . Write the ISO to external drive and make it bootable (make a backup, just in case):
  * Download UNetbootin on your computer from http://unetbootin.sourceforge.net/ for your OS (i.e. Windows version, if you use WIndows)
