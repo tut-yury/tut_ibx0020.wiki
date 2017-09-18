@@ -7,7 +7,7 @@ You will need a computer with Windows, OS X or Linux operating system with 2GB o
 **In case VM is starting, but is extremely slow, please try the latest version of VirtualBox.**
 
 1. Go to http://www.virtualbox.org/wiki/Downloads and download a suitable file for your platform.
-The VM is configured for 4.3.16, but future versions should work too (tested with 5.0.4).
+The VM is configured for 4.3.16, but future versions should work too (tested with 5.1.28).
 1. Install the VirtualBox software for your operating system.
 1. Download virtual machine image from the following URL: http://biorobotics.ttu.ee/Robotics2014/IBX0020-2014.ova (sha256-sum ``f5d2240f9a1c1b702b9075038217e2c686b8c7a50cb0c97724733007242c50f9``)
 1. Import it into VirtualBox:
