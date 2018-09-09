@@ -13,7 +13,7 @@ The VM is configured for version 5.2.18, but future versions should work too.
   * File->Import appliance, then Open Appliance.
   * Browse to the OVA file you downloaded and press Open.
   * Press Next, then Import. Wait for several minutes.
-1. Start your "IBX0020-2014" Virtual Machine by selecting it and pressing the Start button.
+1. Start your "Robotics-2018" Virtual Machine by selecting it and pressing the Start button.
 1. Username is 'user', password is ' ' (one space symbol).
 
 #Alternative (Native) installation
