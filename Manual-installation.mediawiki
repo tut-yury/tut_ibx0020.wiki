@@ -1,15 +1,14 @@
 = Manual (native) installation =
 Before proceeding you need to have a clean (x|l)ubuntu install and internet connection.
-Only LTS versions 12.04 (precise) and 14.04 (trusty) are supported, but everything should work fine also on 12.10, 13.04, 13.10 and 14.10, although, none on non-LTS were tested.
+Only LTS versions 14.04 (trusty) and 18.04 (bionic) are supported, but everything should work fine also on intermediate versions, although, none on non-LTS were tested.
 
-There are several options to install (x|l)ubuntu on your computer (choose 64-bit version for computers running Windows 8 or OS X):
+There are several options to install (x|l)ubuntu on your computer (choose 64-bit version for computers running Windows 8/10 or OS X):
 
 If you are a PC/Mac user, you can choose one of the following:
-* Windows 8/7/Vista/XP: Use your internal HDD/SSD and "Install ubuntu alongside Windows 8" - this will resize your Windows 8 partition and create two additional partitions. Please use at least 12GB + your RAM size when asked to decide how much space is needed.
-* Windows 8/7/Vista/XP: Install ubuntu on an external drive (USB flash, HDD, SD-card, at least 16GB is recommended, 8GB is the absolute minimum. DATA WILL BE DELETED COMPLETELY FROM THE EXTERNAL DRIVE!)
-* Windows 7/Vista/XP: Use the [ht and newertp://www.ubuntu.com/download/desktop/windows-installer WUBI installer] to install ubuntu as a program into your Windows system (16GB free space should suffice).
+* Windows 10/8/7/Vista/XP: Use your internal HDD/SSD and "Install ubuntu alongside Windows 8" - this will resize your Windows 8 partition and create an additional partitions. Please use at least 12GB + your RAM size when asked to decide how much space is needed.
+* Windows 10/8/7/Vista/XP: Install ubuntu on an external drive (USB flash, HDD, SD-card, at least 16GB is recommended, 8GB is the absolute minimum. DATA WILL BE DELETED COMPLETELY FROM THE EXTERNAL DRIVE!)
+* Windows 7/Vista/XP: Use the [http://www.ubuntu.com/download/desktop/windows-installer WUBI installer] to install ubuntu as a program into your Windows system (16GB free space should suffice).
 * OS X: Use boot camp to create partition "for windows" and use its space to install ubuntu.
-* Windows 8/7/Vista/XP/OS X: Use LiveUSB option from [[Installation]].
 
 If you are a Linux user, probably you already know how to partition your drive and install ubuntu, alternatively, you can install/compile ROS on you favorite distribution using [http://wiki.ros.org/ROS/Installation these instructions].
 
