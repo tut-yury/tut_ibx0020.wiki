@@ -1,4 +1,4 @@
-= Manual (native) installation =
+# Manual (native) installation
 Before proceeding you need to have a clean (x|l)ubuntu install and internet connection.
 Only LTS versions 14.04 (trusty) and 18.04 (bionic) are supported, but everything should work fine also on intermediate versions, although, none on non-LTS were tested.
 
@@ -18,13 +18,13 @@ Be advised, that the native installation (except for WUBI installer option) can 
 
 The preferred, safest and fastest way is to use the pre-configured virtual machine image, as described in [[Installation]].
 
-== General packages installation ==
+## General packages installation
 ```bash
 sudo apt-get -y install dkms htop mesa-utils build-essential git
 ```
-== ROS Melodic installation (for 18.04+)==
-
-```sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu '`lsb_release -cs`' main" > /etc/apt/sources.list.d/ros-latest.list' \
+## ROS Melodic installation (for 18.04+)
+```
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu '`lsb_release -cs`' main" > /etc/apt/sources.list.d/ros-latest.list' \
 && wget http://packages.ros.org/ros.key -O - | sudo apt-key add - \
 && sudo apt-get update \
 && sudo apt-get -y install ros-melodic-stage-ros ros-melodic-ros ros-melodic-rosbridge-suite \
@@ -40,5 +40,7 @@ ros-melodic-nodelet-core ros-melodic-octovis \
 && sudo sh -c 'echo "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main" > /etc/apt/sources.list.d/vscode.list' \
 && sudo apt-get install -y apt-transport-https \
 && sudo apt-get update \
-&& sudo apt-get install -y code```
-Start VSCode by typing ```code```, then press Ctrl+P and enter ```ext install ajshort.ros```
+&& sudo apt-get install -y code
+```
+Start VSCode by typing `code`, then press Ctrl+P and enter `ext install ajshort.ros` and press ENTER.
+Reboot VM afterwards
