@@ -1,6 +1,6 @@
 Here are the two options for using software required for the Robotics course.
 
-## Recommended (Virtual) Installation
+# Recommended (Virtual) Installation
 This type of installation is absolutely safe (only one program is needed to be installed) and *IS RECOMMENDED* for most users.
 You will need a computer with Windows, OS X or Linux operating system with 4GB of RAM and 10 GB of disk space to run the VM.
 **Please make sure that virtualization extensions (named VT-x or AMD-V) are enabled in the BIOS of your computer**, otherwise you won't be able to run the VM. 
@@ -16,5 +16,5 @@ The VM is configured for version 5.2.18, but future versions should work too.
 1. Start your "Robotics-2018" Virtual Machine by selecting it and pressing the Start button.
 1. Username is 'user', password is ' ' (one space symbol).
 
-#Alternative (Native) installation
+# Alternative (Native) installation
 If the VM option don't work for you, you can install (l)ubuntu 18.04 on your computer and use instructions from [Manual installation](Manual-installation) to download and install additional software required for the course.
