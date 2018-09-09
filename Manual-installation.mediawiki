@@ -7,13 +7,13 @@ There are several options to install (x|l)ubuntu on your computer (choose 64-bit
 If you are a PC/Mac user, you can choose one of the following:
 * Windows 8/7/Vista/XP: Use your internal HDD/SSD and "Install ubuntu alongside Windows 8" - this will resize your Windows 8 partition and create two additional partitions. Please use at least 12GB + your RAM size when asked to decide how much space is needed.
 * Windows 8/7/Vista/XP: Install ubuntu on an external drive (USB flash, HDD, SD-card, at least 16GB is recommended, 8GB is the absolute minimum. DATA WILL BE DELETED COMPLETELY FROM THE EXTERNAL DRIVE!)
-* Windows 7/Vista/XP: Use the [http://www.ubuntu.com/download/desktop/windows-installer WUBI installer] to install ubuntu as a program into your Windows system (16GB free space should suffice).
+* Windows 7/Vista/XP: Use the [ht and newertp://www.ubuntu.com/download/desktop/windows-installer WUBI installer] to install ubuntu as a program into your Windows system (16GB free space should suffice).
 * OS X: Use boot camp to create partition "for windows" and use its space to install ubuntu.
 * Windows 8/7/Vista/XP/OS X: Use LiveUSB option from [[Installation]].
 
 If you are a Linux user, probably you already know how to partition your drive and install ubuntu, alternatively, you can install/compile ROS on you favorite distribution using [http://wiki.ros.org/ROS/Installation these instructions].
 
-Approximately 2GB of data will be transferred during installation and initial runs of different simulators.
+Approximately 2-3GB of data will be transferred during installation and initial runs of different simulators.
 
 Be advised, that the native installation (except for WUBI installer option) can result in unrecoverable data loss. Proceed only if you know what you are doing.
 
@@ -23,25 +23,7 @@ The preferred, safest and fastest way is to use the pre-configured virtual machi
 ```bash
 sudo apt-get -y install dkms htop mesa-utils build-essential git
 ```
-
-== ROS Hydro installation (for 12.04, 12.10, 13.04, 13.10)==
-
-```bash
-sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu '`lsb_release -cs`' main" > /etc/apt/sources.list.d/ros-latest.list' \
-&& wget http://packages.ros.org/ros.key -O - | sudo apt-key add - \
-&& sudo apt-get update \
-&& sudo apt-get -y install ros-hydro-stage-ros ros-hydro-ros ros-hydro-uwsim ros-hydro-rosbridge-suite \
-ros-hydro-navigation ros-hydro-gmapping ros-hydro-image-pipeline \
-ros-hydro-visualization-tutorials ros-hydro-ros-tutorials ros-hydro-geometry-tutorials ros-hydro-common-tutorials ros-hydro-urdf-tutorial \
-ros-hydro-diagnostics ros-hydro-filters ros-hydro-laser-pipeline ros-hydro-geometry ros-hydro-pluginlib \
-ros-hydro-robot-model ros-hydro-vision-opencv ros-hydro-perception-pcl ros-hydro-rqt-common-plugins ros-hydro-actionlib \
-ros-hydro-rqt-robot-plugins ros-hydro-image-common ros-hydro-dynamic-reconfigure ros-hydro-image-transport-plugins \
-ros-hydro-nodelet-core \
-&& sudo rosdep init && rosdep update && echo "source /opt/ros/hydro/setup.bash" >> ~/.bashrc
-```
-Reopen terminal afterwards
-
-== ROS Indigo installation (for 14.04 and newer)==
+== ROS Indigo installation (for 14.04, 14.10, 15.04, 15.10)==
 
 ```bash
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu '`lsb_release -cs`' main" > /etc/apt/sources.list.d/ros-latest.list' \
