@@ -22,19 +22,23 @@ The preferred, safest and fastest way is to use the pre-configured virtual machi
 ```bash
 sudo apt-get -y install dkms htop mesa-utils build-essential git
 ```
-== ROS Indigo installation (for 14.04, 14.10, 15.04, 15.10)==
+== ROS Melodic installation (for 18.04+)==
 
-```bash
-sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu '`lsb_release -cs`' main" > /etc/apt/sources.list.d/ros-latest.list' \
+```sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu '`lsb_release -cs`' main" > /etc/apt/sources.list.d/ros-latest.list' \
 && wget http://packages.ros.org/ros.key -O - | sudo apt-key add - \
 && sudo apt-get update \
-&& sudo apt-get -y install ros-indigo-stage-ros ros-indigo-ros ros-indigo-uwsim ros-indigo-rosbridge-suite \
-ros-indigo-navigation ros-indigo-gmapping ros-indigo-image-pipeline \
-ros-indigo-visualization-tutorials ros-indigo-ros-tutorials ros-indigo-geometry-tutorials ros-indigo-common-tutorials ros-indigo-urdf-tutorial \
-ros-indigo-diagnostics ros-indigo-filters ros-indigo-laser-pipeline ros-indigo-geometry ros-indigo-pluginlib \
-ros-indigo-robot-model ros-indigo-vision-opencv ros-indigo-perception-pcl ros-indigo-rqt-common-plugins ros-indigo-actionlib \
-ros-indigo-rqt-robot-plugins ros-indigo-image-common ros-indigo-dynamic-reconfigure ros-indigo-image-transport-plugins \
-ros-indigo-nodelet-core \
-&& sudo rosdep init && rosdep update && echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
-```
-Reopen terminal afterwards
+&& sudo apt-get -y install ros-melodic-stage-ros ros-melodic-ros ros-melodic-rosbridge-suite \
+ros-melodic-navigation ros-melodic-image-pipeline \
+ros-melodic-visualization-tutorials ros-melodic-ros-tutorials ros-melodic-geometry-tutorials ros-melodic-common-tutorials ros-melodic-urdf-tutorial \
+ros-melodic-diagnostics ros-melodic-filters ros-melodic-laser-pipeline ros-melodic-geometry ros-melodic-pluginlib \
+ros-melodic-vision-opencv ros-melodic-perception-pcl ros-melodic-rqt-common-plugins ros-melodic-actionlib \
+ros-melodic-rqt-robot-plugins ros-melodic-image-common ros-melodic-dynamic-reconfigure ros-melodic-image-transport-plugins \
+ros-melodic-nodelet-core ros-melodic-octovis \
+&& sudo rosdep init && rosdep update && echo "source /opt/ros/melodic/setup.bash" >> ~/.bashrc \
+&& curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg \
+&& sudo install -o root -g root -m 644 microsoft.gpg /etc/apt/trusted.gpg.d/ \
+&& sudo sh -c 'echo "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main" > /etc/apt/sources.list.d/vscode.list' \
+&& sudo apt-get install -y apt-transport-https \
+&& sudo apt-get update \
+&& sudo apt-get install -y code```
+Start VSCode by typing ```code```, then press Ctrl+P and enter ```ext install ajshort.ros```
