@@ -8,7 +8,7 @@ You will need a computer with Windows, OS X or Linux operating system with 4GB o
 1. Go to http://www.virtualbox.org/wiki/Downloads and download a suitable file for your platform.
 The VM is configured for version 5.2.18, but future versions should work too.
 1. Install the VirtualBox software for your operating system.
-1. Download virtual machine image (~2.2Gb) from the following URL: http://biorobotics.ttu.ee/Robotics2018/Robotics2018.ova
+1. Download virtual machine image (~2GB) from the following URL: http://biorobotics.ttu.ee/Robotics2018/Robotics2018.ova
 1. Import it into VirtualBox:
   * File->Import appliance, then Open Appliance.
   * Browse to the OVA file you downloaded and press Open.
