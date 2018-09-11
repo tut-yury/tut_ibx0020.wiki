@@ -1,7 +1,7 @@
 Here are the two options for using software required for the Robotics course.
 
 # Recommended (Virtual) Installation
-This type of installation is absolutely safe (only one program is needed to be installed) and *IS RECOMMENDED* for most users.
+This type of installation is absolutely safe (only one program is needed to be installed) and **IS RECOMMENDED** for most users.
 You will need a computer with Windows, OS X or Linux operating system with 4GB of RAM and 10 GB of disk space to run the VM.
 **Please make sure that virtualization extensions (named VT-x or AMD-V) are enabled in the BIOS of your computer**, otherwise you won't be able to run the VM. 
 
